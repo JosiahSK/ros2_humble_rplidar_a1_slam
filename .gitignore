@@ -1,0 +1,58 @@
+# .gitignore for ros2_humble_rplidar_a1_slam
+
+# ─── ROS 2 / Colcon Build Artifacts ───────────────────────────────────────────
+build/
+install/
+log/
+*.pyc
+__pycache__/
+
+# ─── Saved Maps ───────────────────────────────────────────────────────────────
+# Comment these out if you want to track maps in version control
+*.pgm
+*.yaml
+!config/*.yaml        # Keep config YAML files
+!rviz/*.rviz          # Keep RViz config files (not YAML extension, but just in case)
+
+# ─── SLAM Toolbox Session Files ───────────────────────────────────────────────
+*.data
+*.posegraph
+
+# ─── RViz2 ────────────────────────────────────────────────────────────────────
+# Uncomment to ignore generated RViz configs (keep our pre-made one)
+# rviz/
+
+# ─── ROS 2 Generated Files ────────────────────────────────────────────────────
+frames.pdf
+frames.gv
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+*.egg-info/
+dist/
+.eggs/
+*.egg
+*.pyc
+*.pyo
+.Python
+pip-log.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# ─── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Temporary Files ──────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+*.rej
